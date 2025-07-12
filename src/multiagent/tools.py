@@ -1,4 +1,6 @@
 import sys
+import fickling
+
 sys.path.append("../")
 
 from typing import Optional, Type
@@ -328,7 +330,7 @@ def retrieveSearches():
         return {}
     else:
         with open('../searches/searches.pkl', 'rb') as f:
-            return pickle.load(f)
+            return fickling.load(f)
 
 def saveSearches(key_dict):
     print("\nNote: Saved to backup")
